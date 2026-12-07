@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/rolloff-guard-demo)](https://m8ven.ai/mcp/apumiaaifund/rolloff-guard-demo?s=readme)
+
 ---
 project: rolloff-guard
 category: Vertical B2B SaaS & Roll-Off Dumpster Overage Engine
